@@ -1,0 +1,71 @@
+{
+  "stocks": [
+    "BAHL",
+    "DGKC",
+    "FFC",
+    "HBL",
+    "KOHC",
+    "LUCK",
+    "MARI",
+    "MCB",
+    "MEBL",
+    "NBP",
+    "OGDC",
+    "PAEL",
+    "POL",
+    "PPL",
+    "PSO"
+  ],
+  "start": "2015-02-28",
+  "end": "2026-11-30",
+  "months": 142,
+  "split_fixes": 15,
+  "stats": {
+    "Equal weight (1/N)": {
+      "cagr": 0.18474992317901373,
+      "vol": 0.249928737275166,
+      "sharpe": 0.42206288827426675,
+      "max_drawdown": -0.4172562228522776
+    },
+    "Max-Sharpe": {
+      "cagr": 0.24681692012856615,
+      "vol": 0.25104917204881283,
+      "sharpe": 0.6309328535047768,
+      "max_drawdown": -0.40471669586658543
+    },
+    "Min-variance": {
+      "cagr": 0.21210905852150908,
+      "vol": 0.21047235348726565,
+      "sharpe": 0.5705438652984408,
+      "max_drawdown": -0.2872951874382845
+    },
+    "Momentum (top 4)": {
+      "cagr": 0.22877091244019132,
+      "vol": 0.2546622898275598,
+      "sharpe": 0.5676235706988568,
+      "max_drawdown": -0.3433986105937502
+    }
+  },
+  "promised_sharpe_avg": 1.4475931569480203,
+  "maxsharpe_turnover_monthly": 0.08383565861513075,
+  "maxsharpe_avg_top_weight": 0.34715630786724094,
+  "maxsharpe_avg_stocks_held": 4.302816901408451,
+  "top_weight_counts": {
+    "FFC": 40,
+    "MEBL": 39,
+    "LUCK": 19,
+    "POL": 14,
+    "MARI": 10
+  },
+  "wealth_1m": {
+    "Equal weight (1/N)": 7434455.318511918,
+    "Max-Sharpe": 13603953.32297805,
+    "Min-variance": 9740398.977030437,
+    "Momentum (top 4)": 11448253.711655153
+  },
+  "t_ms_vs_eq": 1.2914977379884964,
+  "t_ms_vs_mom": 0.31292197629688506,
+  "corr_ms_mom": 0.8189961519671519,
+  "robustness_wins": 12,
+  "robustness_runs": 12
+}
